@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">钟鑫之车</title>
+  <rect width="512" height="512" rx="108" fill="#111215"/>
+  <path d="M68 326h376v50H68z" fill="#f2c14e"/>
+  <path d="M120 254c14-54 42-92 82-114h108c40 22 68 60 82 114l36 20v76H84v-76l36-20z" fill="#d82f38"/>
+  <path d="M172 244c13-34 31-58 56-72h56c25 14 43 38 56 72H172z" fill="#f4f0e4"/>
+  <path d="M188 254h136l-24 52h-88l-24-52z" fill="#141316" opacity=".72"/>
+  <circle cx="158" cy="352" r="48" fill="#141316"/>
+  <circle cx="354" cy="352" r="48" fill="#141316"/>
+  <circle cx="158" cy="352" r="22" fill="#41a6ff"/>
+  <circle cx="354" cy="352" r="22" fill="#41a6ff"/>
+  <path d="M140 286h62v22h-62zM310 286h62v22h-62z" fill="#fff6b8"/>
+  <text x="256" y="318" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="70" font-weight="900" fill="#141316">ZX</text>
+</svg>
